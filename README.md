@@ -56,16 +56,11 @@
     My Github Stats 🐱
 </h2>
 <div align="center">
- 
-![My Github Stats](https://github-readme-stats.vercel.app/api?username=anmolbansal7&layout=compact&hide_border=true&show_icons=true&title_color=fca311&icon_color=38b6ff&text_color=ffffff&bg_color=000000&hide=[%22stars%22]&count_private=true)
+
+| ![My GitHub stats](https://github-stats-extended.vercel.app/api?username=anmolbansal7&rank_icon=github&hide=stars&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true) | ![My top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=anmolbansal7&show_icons=true&theme=chartreuse-dark&count_private=true&layout=compact&hide_border=true&hide=roff,c,css&langs_count=6)
+| ![My GitHub stats](https://github-stats-extended.vercel.app/api?username=anmolb-cogo&rank_icon=github&hide=stars&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true) | ![My top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=anmolb-cogo&show_icons=true&theme=chartreuse-dark&count_private=true&layout=compact&hide_border=true&hide=roff,c,css&langs_count=6)
 
 </div>
-
-<div align="center">
- 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anmolbansal7&langs_count=5&layout=compact&hide_border=true&show_icons=true&title_color=fca311&icon_color=38b6ff&text_color=ffffff&bg_color=000000&hide=[%22stars%22])
-</div>
-
 
 <h2 align="center">
     Get in Touch 📫
