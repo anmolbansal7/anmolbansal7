@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-    <a href = "https://github.com/anmolb-cogo" target="_blank">My Company Account: <b>@anmolb-cogo</b></a>
+    My Company Accounts: <a href = "https://github.com/anmolb-cogo" target="_blank"><b>@anmolb-cogo</b></a> | <a href = "https://github.com/anmolb-tirlan" target="_blank"><b>@anmolb-tirlan</b>
 </div>
 </br>
 <p align="center">
